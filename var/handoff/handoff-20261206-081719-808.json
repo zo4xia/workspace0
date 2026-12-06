@@ -1,0 +1,501 @@
+{
+  "handoffVersion": 1,
+  "confirmedAt": "2026-12-06T08:17:17.739Z",
+  "problemText": "求正方形内阴影面积。图中有一个正方形，边长标注为10cm。正方形内部下方是一个白色的三角形，其顶角为直角，右下角标注为45°。该三角形左侧与正方形左边相交处有一段长度标注为4cm。阴影部分为正方形减去该白色三角形的区域。",
+  "problemType": "geometry",
+  "boardFocus": "geometry_diagram",
+  "relatedKnowledge": [
+    {
+      "知识点": "正方形的面积",
+      "考点": "正方形面积 = 边长 × 边长",
+      "策略方法": "利用正方形边长（10cm）计算总面积，作为求阴影部分面积的基准。",
+      "总结归纳": "掌握正方形面积公式 S = a²，注意边长单位统一。"
+    },
+    {
+      "知识点": "三角形的面积",
+      "考点": "三角形面积 = 底 × 高 ÷ 2",
+      "策略方法": "识别白色三角形为等腰直角三角形，利用直角顶点在正方形边上及45°角性质，推导出两条直角边长度相等，进而利用已知线段长度（4cm）求出底和高。",
+      "总结归纳": "灵活应用三角形面积公式，关键在于通过几何特征（45°、直角）确定底和高的数值。"
+    },
+    {
+      "知识点": "组合图形面积计算",
+      "考点": "阴影面积 = 总面积 - 空白面积",
+      "策略方法": "采用“割补法”或“减法思路”，先计算包含空白部分的整体图形（正方形）面积，再减去空白部分（三角形）面积，得到剩余阴影部分面积。",
+      "总结归纳": "解决不规则或复杂阴影面积问题，通常转化为规则图形面积的差。"
+    },
+    {
+      "知识点": "等腰直角三角形的性质",
+      "考点": "等腰直角三角形两个锐角均为45°，两直角边相等",
+      "策略方法": "根据题目中给出的直角和45°角，判断三角形为等腰直角三角形，从而建立边长之间的等量关系，辅助求解未知边长。",
+      "总结归纳": "利用角度特征识别特殊三角形，是几何解题中破题的关键步骤。"
+    }
+  ],
+  "knowledgeAnalysis": {
+    "suggestedGrade": "5年级",
+    "coreKnowledge": [
+      {
+        "knowledgeId": "kp_142",
+        "knowledgePoint": "正方形的面积",
+        "formula": "正方形面积 = 边长 × 边长",
+        "examinationPoint": "面积计算",
+        "strategy": "根据图形类型选择正确的面积公式，注意单位和条件（如高必须垂直于底）。",
+        "commonMistakes": [
+          "正方形边长计算错误。",
+          "混淆长度、面积、体积单位。"
+        ],
+        "summary": "正方形面积=边长²，单位是平方单位。",
+        "rawKnowledgeRecord": {
+          "编号": "kp_142",
+          "学段": "3-6年级",
+          "系列": "几何形体系列",
+          "类型": "面积公式",
+          "知识点": "正方形的面积",
+          "经典样题": "边长5cm的正方形面积是多少？",
+          "考点": "面积计算",
+          "策略方法": [
+            "根据图形类型选择正确的面积公式，注意单位和条件（如高必须垂直于底）。"
+          ],
+          "讲解要点举例": "面积=边长×边长，单位是平方单位。",
+          "总结归纳": "正方形面积=边长²，单位是平方单位。",
+          "易错点": [
+            "正方形边长计算错误。",
+            "混淆长度、面积、体积单位。"
+          ]
+        }
+      },
+      {
+        "knowledgeId": "kp_127",
+        "knowledgePoint": "三角形面积",
+        "formula": "三角形面积 = 底 × 高 ÷ 2",
+        "examinationPoint": "三角形面积=底×高÷2",
+        "strategy": "三角形面积=底×高÷2",
+        "commonMistakes": [
+          "忘记除以2",
+          "底和高不垂直",
+          "直接乘了两条边"
+        ],
+        "summary": "“三角形面积等于底乘高除以2。千万别忘了除以2。先找底和对应的高。”",
+        "rawKnowledgeRecord": {
+          "编号": "kp_127",
+          "学段": "5年级",
+          "系列": "面积系列",
+          "类型": "图形与几何",
+          "知识点": "三角形面积",
+          "经典样题": "给出底和高，求三角形面积",
+          "考点": "三角形面积=底×高÷2",
+          "策略方法": [
+            "三角形面积=底×高÷2"
+          ],
+          "讲解要点举例": "①两个完全一样的三角形拼成平行四边形→②求一个三角形：平行四边形面积÷2→③公式：底×高÷2→④底和高要垂直",
+          "总结归纳": "“三角形面积等于底乘高除以2。千万别忘了除以2。先找底和对应的高。”",
+          "易错点": [
+            "忘记除以2",
+            "底和高不垂直",
+            "直接乘了两条边"
+          ]
+        }
+      },
+      {
+        "knowledgeId": "kp_118",
+        "knowledgePoint": "认识角、直角、锐角、钝角",
+        "formula": "等腰直角三角形底角为45°",
+        "examinationPoint": "直角=90°，锐角<90°，钝角>90°",
+        "strategy": "角有一个顶点两条边→用三角板比→比直角小为锐角→比直角大为钝角",
+        "commonMistakes": [
+          "锐角和钝角标准搞反",
+          "角的大小与边的长短无关"
+        ],
+        "summary": "“用三角板的直角去比。比直角小是锐角，比直角大是钝角。角的大小看张口，和边长没关系。”",
+        "rawKnowledgeRecord": {
+          "编号": "kp_118",
+          "学段": "2-3年级",
+          "系列": "平面图形认识系列",
+          "类型": "图形与几何",
+          "知识点": "认识角、直角、锐角、钝角",
+          "经典样题": "需要判断角的类型或比较角的大小",
+          "考点": "直角=90°，锐角<90°，钝角>90°",
+          "策略方法": [
+            "角有一个顶点两条边→用三角板比→比直角小为锐角→比直角大为钝角"
+          ],
+          "讲解要点举例": "①角由顶点和两条边组成→②直角=90°→③用三角板测量→④比直角小的角是锐角→⑤比直角大的角是钝角",
+          "总结归纳": "“用三角板的直角去比。比直角小是锐角，比直角大是钝角。角的大小看张口，和边长没关系。”",
+          "易错点": [
+            "锐角和钝角标准搞反",
+            "角的大小与边的长短无关"
+          ]
+        }
+      },
+      {
+        "knowledgeId": "kp_143",
+        "knowledgePoint": "三角形的面积",
+        "formula": "S = 1/2 × 底 × 高",
+        "examinationPoint": "面积计算",
+        "strategy": "根据图形类型选择正确的面积公式，注意单位和条件（如高必须垂直于底）。",
+        "commonMistakes": [
+          "三角形或平行四边形的高未垂直于底。",
+          "计算三角形或梯形面积时忘记除以2。"
+        ],
+        "summary": "三角形面积=底×高÷2，高必须垂直于底。",
+        "rawKnowledgeRecord": {
+          "编号": "kp_143",
+          "学段": "3-6年级",
+          "系列": "几何形体系列",
+          "类型": "面积公式",
+          "知识点": "三角形的面积",
+          "经典样题": "底6cm，高4cm的三角形面积是多少？",
+          "考点": "面积计算",
+          "策略方法": [
+            "根据图形类型选择正确的面积公式，注意单位和条件（如高必须垂直于底）。"
+          ],
+          "讲解要点举例": "面积=底×高÷2，高必须垂直于底。",
+          "总结归纳": "三角形面积=底×高÷2，高必须垂直于底。",
+          "易错点": [
+            "三角形或平行四边形的高未垂直于底。",
+            "计算三角形或梯形面积时忘记除以2。"
+          ]
+        }
+      }
+    ],
+    "teachingFocus": "掌握“总面积减空白面积”的组合图形面积解题思路，并能利用等腰直角三角形性质求出未知边长。",
+    "keyFormulaList": [
+      "正方形面积 = 边长 × 边长",
+      "三角形面积 = 底 × 高 ÷ 2",
+      "阴影面积 = 正方形面积 - 三角形面积"
+    ],
+    "formulaHints": [
+      "正方形面积公式：S=a²，用于计算整体正方形的面积，边长为10cm。",
+      "三角形面积公式：S=1/2×底×高，用于计算白色空白三角形的面积。",
+      "等腰直角三角形性质：若一个三角形有一个直角且另一个角为45°，则第三个角也是45°，且两条直角边长度相等。",
+      "线段和差关系：图中左侧标注4cm为正方形边长的一部分，需结合图形比例或相似性（若涉及）或直接通过直角位置判断得出三角形的底和高。注：根据题目描述，直角在正方形内，且左侧交点距离下底4cm（假设），需仔细审题确定三角形的具体参数，通常此类题中若未给全数据，隐含等腰直角三角形直角顶点到两边的距离与45度有关，或者通过全等/相似推导。*修正*：题目仅说左侧相交处一段为4cm，且顶角为直角，右下角45度。这意味着三角形是等腰直角三角形。如果直角顶点在正方形内部，通常需要通过几何作图或辅助线求解。但在小学题目语境下，更可能的情况是：三角形的两条直角边分别落在正方形的两边上，或者通过“直角+45度”锁定等腰直角，再结合“4cm”这个条件（可能是高，或者是某条边的一部分）来求面积。*注意*：作为知识点修缮，只需列出可能用到的公式，不需给出具体解题数值，公式提示要准确。"
+    ],
+    "commonMistakes": [
+      "未识别出白色三角形是等腰直角三角形，导致无法求出底和高，无法计算三角形面积。",
+      "在计算阴影面积时，误用加法（总面积+空白面积）而非减法（总面积-空白面积）。",
+      "混淆三角形的底和高，忘记在计算三角形面积时除以2。",
+      "对“左侧与正方形左边相交处有一段长度标注为4cm”理解有误，未能正确关联该数据到三角形的边长或高上。"
+    ]
+  },
+  "suggestedGrade": "5年级",
+  "uncertainItems": [
+    "需确认正方形边长是10cm还是4cm与10cm的组合（根据图示，10cm标注在底边，应为正方形边长；4cm标注在左侧部分）。",
+    "需确认白色三角形的具体顶点位置，根据45°和直角判定其为等腰直角三角形。"
+  ],
+  "suggestedLayout": {
+    "orientation": "vertical",
+    "canvasRatio": "1726:980",
+    "margins": {
+      "left": 6,
+      "right": 6,
+      "bottom": 5
+    },
+    "regions": [
+      {
+        "id": "problem_image",
+        "position": {
+          "x": 6,
+          "y": 5,
+          "w": 28
+        },
+        "description": "展示原图，辅助理解几何关系。"
+      },
+      {
+        "id": "analysis",
+        "position": {
+          "x": 36,
+          "y": 5,
+          "w": 30
+        },
+        "description": "分析图形性质（等腰直角三角形、正方形边长）。"
+      },
+      {
+        "id": "solution",
+        "position": {
+          "x": 68,
+          "y": 5,
+          "w": 26
+        },
+        "description": "列式计算阴影面积。"
+      },
+      {
+        "id": "summary",
+        "position": {
+          "x": 36,
+          "y": 70,
+          "w": 58
+        },
+        "description": "总结解题关键步骤。"
+      }
+    ]
+  },
+  "imageKind": "has_diagram",
+  "keepOriginal": true,
+  "sourceImageUrl": "/pic/source-20261206-081717-442.jpg",
+  "sourceImageName": "图片题目.png",
+  "hasSourceImage": true,
+  "coordinateSpec": {
+    "coordinateSystem": "百分比坐标（0—100），原点左上",
+    "format": {
+      "region": "区域：[左%, 上%, 宽%, 高%]，所有百分比最多保留 2 位小数",
+      "point": "起点/终点：[x%, y%]"
+    },
+    "example": "若分析区动作锚点为 [6, 40.62]，则动作参考点为 [6, 40.62]（40.62 = 默认分析区 y，见 boardLayout.js DEFAULT_BOARD_PLAN 派生）"
+  },
+  "zoneAnchors": {
+    "question": {
+      "label": {
+        "x": 5.7,
+        "y": 6.6,
+        "w": 7.1
+      },
+      "labelStartCoord": {
+        "x": 5.7,
+        "y": 6.6
+      },
+      "regionStartCoord": {
+        "x": 6,
+        "y": 42.4,
+        "w": 40.32,
+        "h": null
+      }
+    },
+    "analysis": {
+      "label": {
+        "x": 53.7,
+        "y": 6.6,
+        "w": 7.2
+      },
+      "labelStartCoord": {
+        "x": 53.7,
+        "y": 6.6
+      },
+      "regionStartCoord": {
+        "x": 54,
+        "y": 12.72,
+        "w": 40,
+        "h": 23.35
+      }
+    },
+    "solution": {
+      "label": {
+        "x": 53.7,
+        "y": 36.07,
+        "w": 7.4
+      },
+      "labelStartCoord": {
+        "x": 53.7,
+        "y": 36.07
+      },
+      "regionStartCoord": {
+        "x": 54,
+        "y": 42.19,
+        "w": 40,
+        "h": 23.35
+      }
+    },
+    "summary": {
+      "label": {
+        "x": 53.7,
+        "y": 65.54,
+        "w": 7.2
+      },
+      "labelStartCoord": {
+        "x": 53.7,
+        "y": 65.54
+      },
+      "regionStartCoord": {
+        "x": 54,
+        "y": 71.66,
+        "w": 40,
+        "h": 23.35
+      }
+    }
+  },
+  "topicLayout": {
+    "topicLabel": {
+      "x": 5.7,
+      "y": 6.6,
+      "w": 7.1
+    },
+    "question": {
+      "x": 6,
+      "y": 42.4,
+      "w": 40.32,
+      "fontSize": 30
+    },
+    "image": {
+      "x": 6,
+      "y": 13.2,
+      "w": 37.88
+    },
+    "keepOriginal": true,
+    "blocks": null
+  },
+  "boardPlan": {
+    "canvas": {
+      "w": 1726,
+      "h": 980
+    },
+    "layoutMode": "portrait-left-image",
+    "topicBottomPct": 80.61,
+    "topicLabel": {
+      "x": 5.7,
+      "y": 6.6,
+      "w": 7.1
+    },
+    "question": {
+      "x": 6,
+      "y": 42.4,
+      "w": 40.32,
+      "fontSize": 30
+    },
+    "image": {
+      "x": 6,
+      "y": 13.2,
+      "w": 37.88
+    },
+    "analysisLabel": {
+      "x": 53.7,
+      "y": 6.6,
+      "w": 7.2
+    },
+    "analysis": {
+      "x": 54,
+      "y": 12.72,
+      "w": 40,
+      "h": 23.35
+    },
+    "solutionLabel": {
+      "x": 53.7,
+      "y": 36.07,
+      "w": 7.4
+    },
+    "solution": {
+      "x": 54,
+      "y": 42.19,
+      "w": 40,
+      "h": 23.35
+    },
+    "summaryLabel": {
+      "x": 53.7,
+      "y": 65.54,
+      "w": 7.2
+    },
+    "summary": {
+      "x": 54,
+      "y": 71.66,
+      "w": 40,
+      "h": 23.35
+    },
+    "plannedAt": "2026-12-06T08:17:13.776Z",
+    "method": "portrait-left-image-right-3zones",
+    "overflow": false
+  },
+  "canvasParams": {
+    "canvasSize": {
+      "width": 1726,
+      "height": 980,
+      "unit": "px",
+      "origin": "左上角(0,0), X向右Y向下"
+    },
+    "coordinateSystem": "百分比坐标 0-100",
+    "fontSource": {
+      "handwriting": {
+        "family": "LikeJianJianTi",
+        "choice": "lijian",
+        "fontStack": "\"LikeJianJianTi\", \"平方乔木体\", \"平方韶华体\", \"平方上上谦体\", \"平方三生体\", \"PingFangSaTuoTi\", KaiTi, STKaiti, \"PingFang SC\", serif",
+        "label": "手写体（分析/解答/总结板书，主字体=LikeJianJianTi CDN 490）",
+        "fontWeight": "normal",
+        "cssHref": "/fonts/board-local.css",
+        "cssHrefFallbacks": [
+          "/fonts/board-local.css"
+        ],
+        "loadSnippet": "<link href=\"/fonts/board-local.css\" onload=\"this.rel='stylesheet'\" rel=\"preload\" as=\"style\" crossorigin />",
+        "loadSnippetFallbacks": "",
+        "fallbackSnippet": "<noscript><link rel=\"stylesheet\" href=\"/fonts/board-local.css\" /></noscript>",
+        "usage": "渲染前必须先加载该 CSS（font-family: \"LikeJianJianTi\"; font-weight: normal），字体栈 fallback 顺序见 fontStack；490 不可用时按栈降级"
+      },
+      "question": {
+        "family": "微软雅黑（印刷体，本地字体）",
+        "stack": "\"Microsoft YaHei\"",
+        "label": "印刷体（题目层，微软雅黑本地字体，不加载网络字体）",
+        "fontWeight": "normal"
+      }
+    },
+    "fontSize": {
+      "question": {
+        "px": 30,
+        "family": "微软雅黑（印刷体，30px）",
+        "color": "黑色"
+      },
+      "analysis": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "红色"
+      },
+      "solution": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "黑色"
+      },
+      "summary": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "黑色"
+      }
+    },
+    "lineHeight": {
+      "policy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框",
+      "question": "自然+2px 分数余量（无强制行高规范）",
+      "others": "固定比：普通行 1.2 / 分数行 1.6（无像素余量）",
+      "estimateRatio": 1.2,
+      "extraPx": 2,
+      "normalRatio": 1.2,
+      "stackedRatio": 1.6
+    },
+    "letterSpacing": {
+      "question": "0",
+      "others": "下游渲染参数：字距均匀无随机（2026-10-17 书写抖动全拔，B 不需要处理）"
+    },
+    "style": "老师上课草算演示，微微达芬奇手稿style（草稿推演质感，轻盈生动；板书不可溢出所在区域——区即容器，内容必须留在各区框内）",
+    "boardSpeed": "下游渲染参数：1秒约4.2个汉字，每行±12%轻微抖动；书写时长超出音频窗口时自适应加速压进音频内（音频=行时长唯一主时钟）",
+    "boardSpeedCharsPerSec": 4.2,
+    "boardSpeedJitter": 0.12,
+    "boardSpeedAdaptiveCompress": true,
+    "actionSpeed": "rough-notation underline/circle",
+    "lineHeightPolicy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框"
+  },
+  "showGrid": true,
+  "agentPageName": "第1步 · 贴题识别",
+  "agentCapability": "multimodal",
+  "screenshotUrl": "/pic/shot-20261206-081716-283.jpg",
+  "knowledgeBasePath": "doc/knowledge-a.compact.json",
+  "essence": "解答绝对主体，标准结构",
+  "stageRatioSuggestion": {
+    "type": "b",
+    "cuCode": "CU-03",
+    "category": "方法确定",
+    "topicExamples": "长方形&正方形(面积/周长)、平行四边形/梯形(面积)、植树、鸡兔同笼(假设)、归一、税率、利润利率、比和比例",
+    "suggestedRatio": {
+      "analysis": "5-15%",
+      "solution": "55-65%",
+      "summary": "5-10%",
+      "introAndClosing": "23%"
+    },
+    "essence": "解答绝对主体，标准结构",
+    "confidence": "high"
+  },
+  "环节配比占比": {
+    "type": "b",
+    "cuCode": "CU-03",
+    "category": "方法确定",
+    "topicExamples": "长方形&正方形(面积/周长)、平行四边形/梯形(面积)、植树、鸡兔同笼(假设)、归一、税率、利润利率、比和比例",
+    "suggestedRatio": {
+      "analysis": "5-15%",
+      "solution": "55-65%",
+      "summary": "5-10%",
+      "introAndClosing": "23%"
+    },
+    "essence": "解答绝对主体，标准结构",
+    "confidence": "high"
+  }
+}

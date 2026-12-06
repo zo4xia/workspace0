@@ -1,0 +1,736 @@
+{
+  "rows": [
+    {
+      "stage": "题目",
+      "speech": "同学你好！很高兴为你讲解这道题！",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "题目",
+      "speech": "题目说，甲乙两地相距1152千米，",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "1152千米",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "1152千米",
+              "occurrence": 1
+            },
+            "order": 1,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stage": "题目",
+      "speech": "一列客车和一列货车同时从两地对开，",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "题目",
+      "speech": "货车每小时行72千米，",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "72千米",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "72千米",
+              "occurrence": 1
+            },
+            "order": 2,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stage": "题目",
+      "speech": "比客车快七分之二，",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "七分之二",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "七分之二",
+              "occurrence": 1
+            },
+            "order": 3,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stage": "题目",
+      "speech": "问：两车经过多少小时相遇？",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "分析",
+      "speech": "题目问的是，两车经过多少小时相遇，对吧？",
+      "board": {
+        "content": "求：相遇时间",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "分析",
+      "speech": "已知两地总路程是1152千米。",
+      "board": {
+        "content": "总路程=1152千米",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "分析",
+      "speech": "货车速度是每小时72千米。",
+      "board": {
+        "content": "货车速度=72千米/小时",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "分析",
+      "speech": "货车比客车快七分之二，这里的单位1是客车速度。",
+      "board": {
+        "content": "快七分之二：客车速度是单位1",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "分析",
+      "speech": "要算相遇时间，我们得先知道两车的速度和，对吧？",
+      "board": {
+        "content": "相遇时间=总路程÷速度和",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "先算客车速度，客车速度加上它的七分之二就是货车速度。",
+      "board": {
+        "content": "客车速度 x \\frac{9}{7}=72",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "所以客车速度等于72除以括号里1加七分之二，",
+      "board": {
+        "content": "客车速度=72.-.\\frac{9}{7}",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "也就是72乘以七分之九，算出来是56千米/小时。",
+      "board": {
+        "content": "72 x \\frac{7}{9}=56（千米/小时）",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "再算速度和，客车56加货车72等于128千米/小时。",
+      "board": {
+        "content": "速度和=56+72=128（千米/小时）",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "最后，相遇时间等于总路程除以速度和，",
+      "board": {
+        "content": "相遇时间=1152.-.128",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "算出来是9小时。",
+      "board": {
+        "content": "相遇时间=9（小时）",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "解答",
+      "speech": "所以答：两车经过9小时相遇。",
+      "board": {
+        "content": "答：经过9小时相遇",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "总结",
+      "speech": "总结一下，这种带分数关系的相遇问题，第一步是求速度和。",
+      "board": {
+        "content": "第一步：用分数除法求客车速度，再求速度和",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "总结",
+      "speech": "关键是看清单位1，用已知量除以对应分率，再套相遇公式。",
+      "board": {
+        "content": "第二步：相遇时间=总路程÷速度和",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    },
+    {
+      "stage": "总结",
+      "speech": "路虽远，行则将至，加油！",
+      "board": {
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": []
+    }
+  ],
+  "model": "agnes-3.0-flash",
+  "skillId": "default-fallback",
+  "handoff": {
+    "handoffVersion": 1,
+    "confirmedAt": "2026-12-06T08:06:47.724Z",
+    "problemText": "甲乙两地相距1152千米，一列客车和一列货车同时从两地对开，货车每小时行72千米，比客车快2/7，两车经过多少小时相遇？",
+    "problemType": "word",
+    "boardFocus": "relation_understanding",
+    "relatedKnowledge": [
+      {
+        "编号": "kp_221",
+        "学段": "5-6年级",
+        "系列": "特殊问题系列",
+        "类型": "相遇问题",
+        "知识点": "相遇问题 - 相遇时间",
+        "经典样题": "甲乙两地相距180km，甲速度4km/h，乙速度6km/h，相向而行，多少小时相遇？",
+        "考点": "相遇时间=相遇路程÷速度和，需先求出两车的速度和",
+        "策略方法": "先利用分率关系求出客车速度，再求两车速度和，最后用总路程除以速度和得到相遇时间。",
+        "讲解要点举例": "相遇时间=相遇路程÷（客车速度+货车速度）。",
+        "易错点": "未求出客车速度直接计算，或混淆“比客车快”对应的分率单位。",
+        "总结归纳": "解决相遇问题需先求速度和，速度和=甲速+乙速，时间=路程÷速度和。"
+      },
+      {
+        "编号": "kp_177",
+        "学段": "4-6年级",
+        "系列": "数量关系系列",
+        "类型": "运动问题",
+        "知识点": "速度、时间与路程的关系",
+        "经典样题": "一辆汽车每小时行60千米，行驶3小时，共行多少千米？",
+        "考点": "路程=速度×时间，本题主要逆向运用：由总路程和速度和反求时间。",
+        "策略方法": "利用基本关系式 s=vt 变形为 t=s/v，其中 v 为两车速度和。",
+        "讲解要点举例": "相遇时间 t = 总路程 1152 ÷ 速度和。",
+        "易错点": "公式变形错误，误用乘法求时间。",
+        "总结归纳": "行程问题核心公式 s=vt 及其变形 t=s/v。"
+      },
+      {
+        "编号": "kp_220",
+        "学段": "5-6年级",
+        "系列": "特殊问题系列",
+        "类型": "相遇问题",
+        "知识点": "相遇问题 - 速度和",
+        "经典样题": "甲乙两人相向而行，甲速度4km/h，乙速度6km/h，3小时后相遇，相遇路程是多少？",
+        "考点": "速度和=甲速+乙速，是相遇问题计算时间或路程的关键中间量。",
+        "策略方法": "先确定货车速度，通过分数运算确定客车速度，两者相加得到速度和。",
+        "讲解要点举例": "速度和 = 货车速度 72 + 客车速度 64.8（或分数形式）。",
+        "易错点": "忽略客车速度需要单独计算，直接假设两车速度相等或相加出错。",
+        "总结归纳": "相遇过程中，有效速度为两车速度之和。"
+      },
+      {
+        "编号": "kp_58",
+        "学段": "6年级",
+        "系列": "分数运算系列",
+        "类型": "分数应用题",
+        "知识点": "已知一个数的几分之几是多少或比一个数多/少几分之几求这个数",
+        "经典样题": "甲比乙多 1/3，乙是 60，甲是多少？",
+        "考点": "题目中“货车比客车快 2/7”意味着：(客车速度-货车速度)/客车速度 = 2/7，或者更准确理解为：货车速度比客车速度慢？不，原文是“货车...比客车快2/7”——等等，通常语境下客车比货车快，但题目原文写的是“货车每小时行72千米，比客车快2/7”？这不合常理，需仔细审题。原文：“货车每小时行72千米，比客车快2/7”。这意味着 货车速度 = 客车速度 × (1 + 2/7)。即 72 = 客车 × 9/7。客车 = 72 × 7/9 = 56。若客车是56，货车是72，货车确实比客车快。",
+        "策略方法": "确定单位“1”为客车速度，根据“货车比客车快 2/7”列式：客车速度 = 货车速度 ÷ (1 + 2/7)。",
+        "讲解要点举例": "客车速度 = 72 ÷ (1 + 2/7) = 72 ÷ 9/7 = 72 × 7/9 = 56 (千米/小时)。",
+        "易错点": "单位“1”找错，将货车速度当作单位“1”；分数加减法运算错误；未正确理解“比...快”是加法关系。",
+        "总结归纳": "求比单位1多几分之几的问题，用除法：对应量 ÷ 对应分率。"
+      }
+    ],
+    "knowledgeAnalysis": {
+      "suggestedGrade": "5-6年级",
+      "coreKnowledge": [
+        {
+          "knowledgeId": "kp_104",
+          "knowledgePoint": "行程问题（相遇/追及）",
+          "formula": "相遇时间 = 总路程 ÷ 速度和",
+          "examinationPoint": "相遇：路程=速度和×时间；追及：路程差=速度差×时间",
+          "strategy": "相遇：总路程=速度和×相遇时间；追及：路程差=速度差×追及时间",
+          "commonMistakes": [
+            "相遇和追及公式混用",
+            "速度和与速度差搞反"
+          ],
+          "summary": "“面对面是相遇，用速度和；同向追是追及，用速度差。记住公式，看清题目是哪种类型。”",
+          "rawKnowledgeRecord": {
+            "编号": "kp_104",
+            "学段": "4-6年级",
+            "系列": "典型应用题系列",
+            "类型": "应用题（含解题策略）",
+            "知识点": "行程问题（相遇/追及）",
+            "经典样题": "两人/两车相向或同向运动",
+            "考点": "相遇：路程=速度和×时间；追及：路程差=速度差×时间",
+            "策略方法": [
+              "相遇：总路程=速度和×相遇时间",
+              "追及：路程差=速度差×追及时间"
+            ],
+            "讲解要点举例": "①相遇：两人相向→速度和→总路程=速度和×时间→②相遇时间=总路程÷速度和→③速度和=总路程÷时间→④追及：路程差÷速度差=追及时间",
+            "总结归纳": "“面对面是相遇，用速度和；同向追是追及，用速度差。记住公式，看清题目是哪种类型。”",
+            "易错点": [
+              "相遇和追及公式混用",
+              "速度和与速度差搞反"
+            ]
+          }
+        },
+        {
+          "knowledgeId": "kp_177",
+          "knowledgePoint": "速度×时间=路程",
+          "formula": "速度 × 时间 = 路程",
+          "examinationPoint": "运动问题",
+          "strategy": "运动问题的三个基本公式：路程=速度×时间，时间=路程÷速度，速度=路程÷时间。",
+          "commonMistakes": [
+            "速度与时间单位不一致。"
+          ],
+          "summary": "路程=速度×时间。",
+          "rawKnowledgeRecord": {
+            "编号": "kp_177",
+            "学段": "4-6年级",
+            "系列": "数量关系系列",
+            "类型": "运动问题",
+            "知识点": "速度×时间=路程",
+            "经典样题": "一辆汽车每小时行60千米，行驶3小时，共行多少千米？",
+            "考点": "运动问题",
+            "策略方法": [
+              "运动问题的三个基本公式：路程=速度×时间，时间=路程÷速度，速度=路程÷时间。"
+            ],
+            "讲解要点举例": "路程=速度×时间。",
+            "总结归纳": "路程=速度×时间。",
+            "易错点": [
+              "速度与时间单位不一致。"
+            ]
+          }
+        },
+        {
+          "knowledgeId": "kp_58",
+          "knowledgePoint": "一个数除以分数",
+          "formula": "除以一个分数等于乘以它的倒数",
+          "examinationPoint": "除以一个数（0除外）=乘这个数的倒数",
+          "strategy": "除以一个分数=乘这个分数的倒数→按分数乘法计算",
+          "commonMistakes": [
+            "倒数写反（分子分母写反）",
+            "除号没变乘号"
+          ],
+          "summary": "“除以一个分数，等于乘它的倒数。记住两个动作：除号变乘号，分数翻过来。”",
+          "rawKnowledgeRecord": {
+            "编号": "kp_58",
+            "学段": "6年级",
+            "系列": "分数除法系列",
+            "类型": "分数运算",
+            "知识点": "一个数除以分数",
+            "经典样题": "整数或分数除以一个分数（如3÷2/5、3/4÷2/5）",
+            "考点": "除以一个数（0除外）=乘这个数的倒数",
+            "策略方法": [
+              "除以一个分数=乘这个分数的倒数→按分数乘法计算"
+            ],
+            "讲解要点举例": "①除以一个分数→②写出这个分数的倒数（分子分母交换）→③除号变乘号→④按分数乘法算→⑤约分",
+            "总结归纳": "“除以一个分数，等于乘它的倒数。记住两个动作：除号变乘号，分数翻过来。”",
+            "易错点": [
+              "倒数写反（分子分母写反）",
+              "除号没变乘号"
+            ]
+          }
+        }
+      ],
+      "teachingFocus": "掌握在含有分数关系的相遇问题中，先通过分数除法求出未知速度，再求速度和，最后计算相遇时间的解题思路。",
+      "keyFormulaList": [
+        "客车速度 = 货车速度 ÷ (1 + 2/7)",
+        "速度和 = 客车速度 + 货车速度",
+        "相遇时间 = 总路程 ÷ 速度和"
+      ],
+      "formulaHints": [
+        "分数除法应用：已知比A多n/m的数是B，求A，公式为 A = B ÷ (1 + n/m)，本题中客车速度即为单位“1”",
+        "相遇问题基本公式：相遇时间 = 总路程 ÷ 速度和，用于最后一步求时间",
+        "速度和计算：速度和 = 甲速 + 乙速，需先算出客车速度后再相加"
+      ],
+      "commonMistakes": [
+        "错误理解“货车比客车快2/7”的含义，误算为货车速度=客车速度×2/7，或搞反快慢关系导致单位“1”找错",
+        "计算客车速度时忘记用除法，或者在分数运算中倒数使用错误（如 72 ÷ 9/7 误算为 72 × 7/9 之前的步骤出错）",
+        "直接拿1152除以72，忽略了客车也有速度且在运动，漏算客车速度"
+      ]
+    },
+    "suggestedGrade": "5-6年级",
+    "uncertainItems": [],
+    "suggestedLayout": {
+      "topic": {
+        "x": 6,
+        "y": 5,
+        "w": 88
+      },
+      "analysis": {
+        "x": 6,
+        "y": 15,
+        "w": 58
+      },
+      "solution": {
+        "x": 68,
+        "y": 15,
+        "w": 26
+      },
+      "summary": {
+        "x": 6,
+        "y": 80,
+        "w": 88
+      }
+    },
+    "imageKind": "text_only",
+    "keepOriginal": false,
+    "sourceImageUrl": null,
+    "sourceImageName": "屏幕截图 2026-12-03 114001.png",
+    "hasSourceImage": true,
+    "coordinateSpec": {
+      "coordinateSystem": "百分比坐标（0—100），原点左上",
+      "format": {
+        "region": "区域：[左%, 上%, 宽%, 高%]，所有百分比最多保留 2 位小数",
+        "point": "起点/终点：[x%, y%]"
+      },
+      "example": "若分析区动作锚点为 [6, 40.62]，则动作参考点为 [6, 40.62]（40.62 = 默认分析区 y，见 boardLayout.js DEFAULT_BOARD_PLAN 派生）"
+    },
+    "zoneAnchors": {
+      "question": {
+        "label": {
+          "x": 5.7,
+          "y": 6.6,
+          "w": 7.1
+        },
+        "labelStartCoord": {
+          "x": 5.7,
+          "y": 6.6
+        },
+        "regionStartCoord": {
+          "x": 6,
+          "y": 13.32,
+          "w": 40.32,
+          "h": null
+        }
+      },
+      "analysis": {
+        "label": {
+          "x": 5.7,
+          "y": 34.5,
+          "w": 7.2
+        },
+        "labelStartCoord": {
+          "x": 5.7,
+          "y": 34.5
+        },
+        "regionStartCoord": {
+          "x": 6,
+          "y": 40.62,
+          "w": 44,
+          "h": 54.38
+        }
+      },
+      "solution": {
+        "label": {
+          "x": 53.7,
+          "y": 6.6,
+          "w": 7.4
+        },
+        "labelStartCoord": {
+          "x": 53.7,
+          "y": 6.6
+        },
+        "regionStartCoord": {
+          "x": 54,
+          "y": 14,
+          "w": 40,
+          "h": 44
+        }
+      },
+      "summary": {
+        "label": {
+          "x": 53.7,
+          "y": 62,
+          "w": 7.2
+        },
+        "labelStartCoord": {
+          "x": 53.7,
+          "y": 62
+        },
+        "regionStartCoord": {
+          "x": 54,
+          "y": 69.5,
+          "w": 40,
+          "h": 22
+        }
+      }
+    },
+    "topicLayout": {
+      "topicLabel": {
+        "x": 5.7,
+        "y": 6.6,
+        "w": 7.1
+      },
+      "question": {
+        "x": 6,
+        "y": 13.32,
+        "w": 40.32,
+        "fontSize": 30
+      },
+      "image": null,
+      "keepOriginal": false,
+      "blocks": null
+    },
+    "boardPlan": {
+      "canvas": {
+        "w": 1726,
+        "h": 980
+      },
+      "layoutMode": "portrait",
+      "topicBottomPct": 26.57,
+      "topicLabel": {
+        "x": 5.7,
+        "y": 6.6,
+        "w": 7.1
+      },
+      "question": {
+        "x": 6,
+        "y": 13.32,
+        "w": 40.32,
+        "fontSize": 30
+      },
+      "image": null,
+      "analysisLabel": {
+        "x": 5.7,
+        "y": 34.5,
+        "w": 7.2
+      },
+      "analysis": {
+        "x": 6,
+        "y": 40.62,
+        "w": 44,
+        "h": 54.38
+      },
+      "solutionLabel": {
+        "x": 53.7,
+        "y": 6.6,
+        "w": 7.4
+      },
+      "solution": {
+        "x": 54,
+        "y": 14,
+        "w": 40,
+        "h": 44
+      },
+      "summaryLabel": {
+        "x": 53.7,
+        "y": 62,
+        "w": 7.2
+      },
+      "summary": {
+        "x": 54,
+        "y": 69.5,
+        "w": 40,
+        "h": 22
+      },
+      "plannedAt": "2026-12-06T08:06:42.361Z",
+      "method": "verified-layout-rule",
+      "overflow": false
+    },
+    "canvasParams": {
+      "canvasSize": {
+        "width": 1726,
+        "height": 980,
+        "unit": "px",
+        "origin": "左上角(0,0), X向右Y向下"
+      },
+      "coordinateSystem": "百分比坐标 0-100",
+      "fontSource": {
+        "handwriting": {
+          "family": "LikeJianJianTi",
+          "choice": "lijian",
+          "fontStack": "\"LikeJianJianTi\", \"平方乔木体\", \"平方韶华体\", \"平方上上谦体\", \"平方三生体\", \"PingFangSaTuoTi\", KaiTi, STKaiti, \"PingFang SC\", serif",
+          "label": "手写体（分析/解答/总结板书，主字体=LikeJianJianTi CDN 490）",
+          "fontWeight": "normal",
+          "cssHref": "/fonts/board-local.css",
+          "cssHrefFallbacks": [
+            "/fonts/board-local.css"
+          ],
+          "loadSnippet": "<link href=\"/fonts/board-local.css\" onload=\"this.rel='stylesheet'\" rel=\"preload\" as=\"style\" crossorigin />",
+          "loadSnippetFallbacks": "",
+          "fallbackSnippet": "<noscript><link rel=\"stylesheet\" href=\"/fonts/board-local.css\" /></noscript>",
+          "usage": "渲染前必须先加载该 CSS（font-family: \"LikeJianJianTi\"; font-weight: normal），字体栈 fallback 顺序见 fontStack；490 不可用时按栈降级"
+        },
+        "question": {
+          "family": "微软雅黑（印刷体，本地字体）",
+          "stack": "\"Microsoft YaHei\"",
+          "label": "印刷体（题目层，微软雅黑本地字体，不加载网络字体）",
+          "fontWeight": "normal"
+        }
+      },
+      "fontSize": {
+        "question": {
+          "px": 30,
+          "family": "微软雅黑（印刷体，30px）",
+          "color": "黑色"
+        },
+        "analysis": {
+          "px": 40,
+          "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+          "color": "红色"
+        },
+        "solution": {
+          "px": 40,
+          "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+          "color": "黑色"
+        },
+        "summary": {
+          "px": 40,
+          "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+          "color": "黑色"
+        }
+      },
+      "lineHeight": {
+        "policy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框",
+        "question": "自然+2px 分数余量（无强制行高规范）",
+        "others": "固定比：普通行 1.2 / 分数行 1.6（无像素余量）",
+        "estimateRatio": 1.2,
+        "extraPx": 2,
+        "normalRatio": 1.2,
+        "stackedRatio": 1.6
+      },
+      "letterSpacing": {
+        "question": "0",
+        "others": "下游渲染参数：字距均匀无随机（2026-10-17 书写抖动全拔，B 不需要处理）"
+      },
+      "style": "老师上课草算演示，微微达芬奇手稿style（草稿推演质感，轻盈生动；板书不可溢出所在区域——区即容器，内容必须留在各区框内）",
+      "boardSpeed": "下游渲染参数：1秒约4.2个汉字，每行±12%轻微抖动；书写时长超出音频窗口时自适应加速压进音频内（音频=行时长唯一主时钟）",
+      "boardSpeedCharsPerSec": 4.2,
+      "boardSpeedJitter": 0.12,
+      "boardSpeedAdaptiveCompress": true,
+      "actionSpeed": "rough-notation underline/circle",
+      "lineHeightPolicy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框"
+    },
+    "showGrid": true,
+    "agentPageName": "第1步 · 贴题识别",
+    "agentCapability": "multimodal",
+    "screenshotUrl": "/pic/shot-20261206-080646-232.jpg",
+    "knowledgeBasePath": "doc/knowledge-a.compact.json",
+    "essence": "边画边讲，模型即分析载体",
+    "stageRatioSuggestion": {
+      "type": "d",
+      "cuCode": "CU-04",
+      "category": "建模推导",
+      "topicExamples": "行程、工程、浓度、等量代换与应用、列方程解应用",
+      "suggestedRatio": {
+        "analysis": "5-15%",
+        "solution": "55-70%",
+        "summary": "5-10%",
+        "introAndClosing": "20%"
+      },
+      "essence": "边画边讲，模型即分析载体",
+      "confidence": "high"
+    },
+    "环节配比占比": {
+      "type": "d",
+      "cuCode": "CU-04",
+      "category": "建模推导",
+      "topicExamples": "行程、工程、浓度、等量代换与应用、列方程解应用",
+      "suggestedRatio": {
+        "analysis": "5-15%",
+        "solution": "55-70%",
+        "summary": "5-10%",
+        "introAndClosing": "20%"
+      },
+      "essence": "边画边讲，模型即分析载体",
+      "confidence": "high"
+    }
+  },
+  "usage": {
+    "completion_tokens": 1779,
+    "prompt_tokens": 21738,
+    "total_tokens": 23517,
+    "prompt_tokens_details": {
+      "cached_tokens": 8192,
+      "image_tokens": 350
+    }
+  },
+  "finishReason": "stop",
+  "createdAt": "2026-12-06T08:07:31.679Z"
+}

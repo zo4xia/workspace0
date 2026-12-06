@@ -53,11 +53,7 @@ dev.out.log
 /test
 /prompt
 # 2026-12-01：裸 prompt/test 会匹配任意层级同名目录（曾误伤 src/agent-b-v2/prompt/），收窄为仅根目录
-var/_*.mjs
-var/_*.txt
-var/_*.json
-var/runtime-prompt-snapshot.txt
-.codebuddy/
+
 
 server.log
 # Skills directory
@@ -80,13 +76,4 @@ tool-results/
 .zcode-site/
 
 # 2026-12-05 仓库清理：运行期数据与构建产物不入库
-/var/handoff/
-/var/deliverable/
-/public/pic/
-/public/audio-cache/
-/public/board-result/
-/download/
-/delivery-build/
-/push-stage/
-/.zcode-site.json
-.env
+

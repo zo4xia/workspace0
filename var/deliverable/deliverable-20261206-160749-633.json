@@ -1,0 +1,1628 @@
+{
+  "apiSpecVersion": "2.0.0",
+  "specificationSummary": "Each row contains speech, board, and underline/circle actions; timing is computed by the program.",
+  "specAnnotation": "画布规格批注：尺寸 1726x980、比例、题目/板书字号、stage 四区坐标落座区间、越界与手稿风格。",
+  "projectCode": "20261206-160749-633",
+  "problemText": "甲乙两地相距1152千米，一列客车和一列货车同时从两地对开，货车每小时行72千米，比客车快2/7，两车经过多少小时相遇？",
+  "sourceImageUrl": "",
+  "keepOriginal": false,
+  "imageKind": "text_only",
+  "screenshotUrl": "../pic/shot-20261206-080646-232.jpg",
+  "topicLayout": {
+    "topicLabel": {
+      "x": 5.7,
+      "y": 6.6,
+      "w": 7.1
+    },
+    "question": {
+      "x": 6,
+      "y": 13.32,
+      "w": 40.32,
+      "fontSize": 30
+    },
+    "image": null,
+    "keepOriginal": false,
+    "blocks": null
+  },
+  "canvasParams": {
+    "source": "handoff (Agent A 根据题目实时判断，为唯一真相源)",
+    "canvasSize": {
+      "width": 1726,
+      "height": 980,
+      "unit": "px",
+      "origin": "左上角(0,0), X向右Y向下"
+    },
+    "coordinateSystem": "百分比坐标 0-100",
+    "fontSource": {
+      "handwriting": {
+        "family": "LikeJianJianTi",
+        "choice": "lijian",
+        "fontStack": "\"LikeJianJianTi\", \"平方乔木体\", \"平方韶华体\", \"平方上上谦体\", \"平方三生体\", \"PingFangSaTuoTi\", KaiTi, STKaiti, \"PingFang SC\", serif",
+        "label": "手写体（分析/解答/总结板书，主字体=LikeJianJianTi CDN 490）",
+        "fontWeight": "normal",
+        "cssHref": "/fonts/board-local.css",
+        "cssHrefFallbacks": [
+          "/fonts/board-local.css"
+        ],
+        "loadSnippet": "<link href=\"/fonts/board-local.css\" onload=\"this.rel='stylesheet'\" rel=\"preload\" as=\"style\" crossorigin />",
+        "loadSnippetFallbacks": "",
+        "fallbackSnippet": "<noscript><link rel=\"stylesheet\" href=\"/fonts/board-local.css\" /></noscript>",
+        "usage": "渲染前必须先加载该 CSS（font-family: \"LikeJianJianTi\"; font-weight: normal），字体栈 fallback 顺序见 fontStack；490 不可用时按栈降级"
+      },
+      "question": {
+        "family": "微软雅黑（印刷体，本地字体）",
+        "stack": "\"Microsoft YaHei\"",
+        "label": "印刷体（题目层，微软雅黑本地字体，不加载网络字体）",
+        "fontWeight": "normal"
+      }
+    },
+    "fontSize": {
+      "question": {
+        "px": 30,
+        "family": "微软雅黑（印刷体，30px）",
+        "color": "黑色"
+      },
+      "analysis": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "红色"
+      },
+      "solution": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "黑色"
+      },
+      "summary": {
+        "px": 40,
+        "family": "LikeJianJianTi（手写体，网络字体 fontSource.handwriting 主 CDN 490，font-weight: normal，约题目的1.2~1.5倍，推荐40px）",
+        "color": "黑色"
+      }
+    },
+    "lineHeight": {
+      "policy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框",
+      "question": "自然+2px 分数余量（无强制行高规范）",
+      "others": "固定比：普通行 1.2 / 分数行 1.6（无像素余量）",
+      "estimateRatio": 1.2,
+      "extraPx": 2,
+      "normalRatio": 1.2,
+      "stackedRatio": 1.6
+    },
+    "letterSpacing": {
+      "question": "0",
+      "others": "下游渲染参数：字距均匀无随机（2026-10-17 书写抖动全拔，B 不需要处理）"
+    },
+    "style": "老师上课草算演示，微微达芬奇手稿style（草稿推演质感，轻盈生动；板书不可溢出所在区域——区即容器，内容必须留在各区框内）",
+    "boardSpeed": "下游渲染参数：1秒约4.2个汉字，每行±12%轻微抖动；书写时长超出音频窗口时自适应加速压进音频内（音频=行时长唯一主时钟）",
+    "boardSpeedCharsPerSec": 4.2,
+    "boardSpeedJitter": 0.12,
+    "boardSpeedAdaptiveCompress": true,
+    "actionSpeed": "rough-notation underline/circle",
+    "lineHeightPolicy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框"
+  },
+  "boardPlan": {
+    "canvas": {
+      "w": 1726,
+      "h": 980
+    },
+    "layoutMode": "portrait",
+    "topicLabel": {
+      "x": 5.7,
+      "y": 6.6,
+      "w": 7.1
+    },
+    "question": {
+      "x": 6,
+      "y": 13.32,
+      "w": 40.32,
+      "h": ""
+    },
+    "analysisLabel": {
+      "x": 5.7,
+      "y": 34.5,
+      "w": 7.2
+    },
+    "analysis": {
+      "x": 6,
+      "y": 40.62,
+      "w": 44,
+      "h": 54.38
+    },
+    "solutionLabel": {
+      "x": 53.7,
+      "y": 6.6,
+      "w": 7.4
+    },
+    "solution": {
+      "x": 54,
+      "y": 14,
+      "w": 40,
+      "h": 44
+    },
+    "summaryLabel": {
+      "x": 53.7,
+      "y": 62,
+      "w": 7.2
+    },
+    "summary": {
+      "x": 54,
+      "y": 69.5,
+      "w": 40,
+      "h": 22
+    },
+    "image": null
+  },
+  "uiSettings": {
+    "coordinateMode": "百分比",
+    "questionFontFamily": "\"Microsoft YaHei\"",
+    "lineHeightPolicy": "题目层：自然行高（CSS line-height: normal / 字体自身度量）+2px 分数余量，不设强制行高规范；板书层（分析/解答/总结，2026-12-03 拍板）：固定比行高——普通行 = 字号×1.2、分数堆叠行 = 字号×1.6，不再叠任何像素余量；区域内行内段落自然间距、自然换行，内容不得溢出所在区框",
+    "audioSpeedPolicy": "（有音频 url 的，以音频自然播放时间为准，一组一组自然播放；无音频 url 的，用兜底演示数据占位，按 160 字/分估算凑数演示）",
+    "questionFontSize": "30px",
+    "rowGapMs": 1000,
+    "voiceReferenceId": "fcee4dd834844f28a92b246e0d996104",
+    "handwritingFontChoice": "lijian",
+    "handwritingFont": "LikeJianJianTi"
+  },
+  "problemInfo": {
+    "screenshotUrl": "../pic/shot-20261206-080646-232.jpg",
+    "sourceImageUrl": "",
+    "keepOriginal": false,
+    "imageKind": "text_only",
+    "problemType": "word",
+    "relatedKnowledge": [
+      {
+        "编号": "kp_221",
+        "学段": "5-6年级",
+        "系列": "特殊问题系列",
+        "类型": "相遇问题",
+        "知识点": "相遇问题 - 相遇时间",
+        "经典样题": "甲乙两地相距180km，甲速度4km/h，乙速度6km/h，相向而行，多少小时相遇？",
+        "考点": "相遇时间=相遇路程÷速度和，需先求出两车的速度和",
+        "策略方法": "先利用分率关系求出客车速度，再求两车速度和，最后用总路程除以速度和得到相遇时间。",
+        "讲解要点举例": "相遇时间=相遇路程÷（客车速度+货车速度）。",
+        "易错点": "未求出客车速度直接计算，或混淆“比客车快”对应的分率单位。",
+        "总结归纳": "解决相遇问题需先求速度和，速度和=甲速+乙速，时间=路程÷速度和。"
+      },
+      {
+        "编号": "kp_177",
+        "学段": "4-6年级",
+        "系列": "数量关系系列",
+        "类型": "运动问题",
+        "知识点": "速度、时间与路程的关系",
+        "经典样题": "一辆汽车每小时行60千米，行驶3小时，共行多少千米？",
+        "考点": "路程=速度×时间，本题主要逆向运用：由总路程和速度和反求时间。",
+        "策略方法": "利用基本关系式 s=vt 变形为 t=s/v，其中 v 为两车速度和。",
+        "讲解要点举例": "相遇时间 t = 总路程 1152 ÷ 速度和。",
+        "易错点": "公式变形错误，误用乘法求时间。",
+        "总结归纳": "行程问题核心公式 s=vt 及其变形 t=s/v。"
+      },
+      {
+        "编号": "kp_220",
+        "学段": "5-6年级",
+        "系列": "特殊问题系列",
+        "类型": "相遇问题",
+        "知识点": "相遇问题 - 速度和",
+        "经典样题": "甲乙两人相向而行，甲速度4km/h，乙速度6km/h，3小时后相遇，相遇路程是多少？",
+        "考点": "速度和=甲速+乙速，是相遇问题计算时间或路程的关键中间量。",
+        "策略方法": "先确定货车速度，通过分数运算确定客车速度，两者相加得到速度和。",
+        "讲解要点举例": "速度和 = 货车速度 72 + 客车速度 64.8（或分数形式）。",
+        "易错点": "忽略客车速度需要单独计算，直接假设两车速度相等或相加出错。",
+        "总结归纳": "相遇过程中，有效速度为两车速度之和。"
+      },
+      {
+        "编号": "kp_58",
+        "学段": "6年级",
+        "系列": "分数运算系列",
+        "类型": "分数应用题",
+        "知识点": "已知一个数的几分之几是多少或比一个数多/少几分之几求这个数",
+        "经典样题": "甲比乙多 1/3，乙是 60，甲是多少？",
+        "考点": "题目中“货车比客车快 2/7”意味着：(客车速度-货车速度)/客车速度 = 2/7，或者更准确理解为：货车速度比客车速度慢？不，原文是“货车...比客车快2/7”——等等，通常语境下客车比货车快，但题目原文写的是“货车每小时行72千米，比客车快2/7”？这不合常理，需仔细审题。原文：“货车每小时行72千米，比客车快2/7”。这意味着 货车速度 = 客车速度 × (1 + 2/7)。即 72 = 客车 × 9/7。客车 = 72 × 7/9 = 56。若客车是56，货车是72，货车确实比客车快。",
+        "策略方法": "确定单位“1”为客车速度，根据“货车比客车快 2/7”列式：客车速度 = 货车速度 ÷ (1 + 2/7)。",
+        "讲解要点举例": "客车速度 = 72 ÷ (1 + 2/7) = 72 ÷ 9/7 = 72 × 7/9 = 56 (千米/小时)。",
+        "易错点": "单位“1”找错，将货车速度当作单位“1”；分数加减法运算错误；未正确理解“比...快”是加法关系。",
+        "总结归纳": "求比单位1多几分之几的问题，用除法：对应量 ÷ 对应分率。"
+      }
+    ],
+    "teachingFocus": "掌握在含有分数关系的相遇问题中，先通过分数除法求出未知速度，再求速度和，最后计算相遇时间的解题思路。",
+    "keyFormulaList": [
+      "客车速度 = 货车速度 ÷ (1 + 2/7)",
+      "速度和 = 客车速度 + 货车速度",
+      "相遇时间 = 总路程 ÷ 速度和"
+    ],
+    "zoneAnchors": {
+      "question": {
+        "label": {
+          "x": 5.7,
+          "y": 6.6,
+          "w": 7.1
+        },
+        "labelStartCoord": {
+          "x": 5.7,
+          "y": 6.6
+        },
+        "regionStartCoord": {
+          "x": 6,
+          "y": 13.32,
+          "w": 40.32,
+          "h": null
+        }
+      },
+      "analysis": {
+        "label": {
+          "x": 5.7,
+          "y": 34.5,
+          "w": 7.2
+        },
+        "labelStartCoord": {
+          "x": 5.7,
+          "y": 34.5
+        },
+        "regionStartCoord": {
+          "x": 6,
+          "y": 40.62,
+          "w": 44,
+          "h": 54.38
+        }
+      },
+      "solution": {
+        "label": {
+          "x": 53.7,
+          "y": 6.6,
+          "w": 7.4
+        },
+        "labelStartCoord": {
+          "x": 53.7,
+          "y": 6.6
+        },
+        "regionStartCoord": {
+          "x": 54,
+          "y": 14,
+          "w": 40,
+          "h": 44
+        }
+      },
+      "summary": {
+        "label": {
+          "x": 53.7,
+          "y": 62,
+          "w": 7.2
+        },
+        "labelStartCoord": {
+          "x": 53.7,
+          "y": 62
+        },
+        "regionStartCoord": {
+          "x": 54,
+          "y": 69.5,
+          "w": 40,
+          "h": 22
+        }
+      }
+    },
+    "stageRatios": {
+      "analysis": "5-15%",
+      "solution": "55-70%",
+      "summary": "5-10%",
+      "introAndClosing": "20%"
+    },
+    "stageRatioSuggestion": {
+      "type": "d",
+      "cuCode": "CU-04",
+      "category": "建模推导",
+      "topicExamples": "行程、工程、浓度、等量代换与应用、列方程解应用",
+      "suggestedRatio": {
+        "analysis": "5-15%",
+        "solution": "55-70%",
+        "summary": "5-10%",
+        "introAndClosing": "20%"
+      },
+      "essence": "边画边讲，模型即分析载体",
+      "confidence": "high"
+    }
+  },
+  "meta": {
+    "problemType": "word",
+    "boardFocus": "relation_understanding",
+    "gradeLevel": "5-6年级",
+    "knowledgeTitle": "相遇问题 - 相遇时间",
+    "canvasSize": {
+      "width": 1726,
+      "height": 980
+    }
+  },
+  "stats": {
+    "totalDuration": 165,
+    "totalDurationText": "2分45秒",
+    "stepCount": 21,
+    "charCount": 339,
+    "actionCount": 3
+  },
+  "checkInfo": {
+    "checkApplied": false,
+    "changeCount": 0
+  },
+  "rows": [
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "同学你好！很高兴为你讲解这道题！",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 5250,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5250,
+          "endOffsetMs": 5250,
+          "text": "同学你好！很高兴为你讲解这道题！"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 5250,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5250,
+          "endOffsetMs": 5250,
+          "text": "同学你好！很高兴为你讲解这道题！"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "题目说，甲乙两地相距1152千米，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "1152千米",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "1152千米",
+              "occurrence": 1
+            },
+            "order": 1,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ],
+      "estimatedDurationMs": 6625,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 6625,
+          "endOffsetMs": 6625,
+          "text": "题目说，甲乙两地相距1152千米，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 3897,
+          "durationMs": 1500,
+          "endOffsetMs": 5397,
+          "action": {
+            "triggerKeyword": "1152千米",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "1152千米",
+                "occurrence": 1
+              },
+              "order": 1,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 6625,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 6625,
+          "endOffsetMs": 6625,
+          "text": "题目说，甲乙两地相距1152千米，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 3897,
+          "durationMs": 1500,
+          "endOffsetMs": 5397,
+          "action": {
+            "triggerKeyword": "1152千米",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "1152千米",
+                "occurrence": 1
+              },
+              "order": 1,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "一列客车和一列货车同时从两地对开，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 6500,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 6500,
+          "endOffsetMs": 6500,
+          "text": "一列客车和一列货车同时从两地对开，"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 6500,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 6500,
+          "endOffsetMs": 6500,
+          "text": "一列客车和一列货车同时从两地对开，"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "货车每小时行72千米，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "72千米",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "72千米",
+              "occurrence": 1
+            },
+            "order": 2,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ],
+      "estimatedDurationMs": 4250,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4250,
+          "endOffsetMs": 4250,
+          "text": "货车每小时行72千米，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 2318,
+          "durationMs": 1000,
+          "endOffsetMs": 3318,
+          "action": {
+            "triggerKeyword": "72千米",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "72千米",
+                "occurrence": 1
+              },
+              "order": 2,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 4250,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4250,
+          "endOffsetMs": 4250,
+          "text": "货车每小时行72千米，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 2318,
+          "durationMs": 1000,
+          "endOffsetMs": 3318,
+          "action": {
+            "triggerKeyword": "72千米",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "72千米",
+                "occurrence": 1
+              },
+              "order": 2,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "比客车快七分之二，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [
+        {
+          "triggerKeyword": "七分之二",
+          "action": {
+            "tool": "rough-notation",
+            "action": "underline",
+            "target": {
+              "region": "question",
+              "exactText": "七分之二",
+              "occurrence": 1
+            },
+            "order": 3,
+            "options": {
+              "type": "underline",
+              "animate": true,
+              "color": "#dc2626",
+              "strokeWidth": 2,
+              "padding": 5,
+              "iterations": 2,
+              "multiline": false,
+              "rtl": false
+            }
+          }
+        }
+      ],
+      "estimatedDurationMs": 3500,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 3500,
+          "endOffsetMs": 3500,
+          "text": "比客车快七分之二，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 1556,
+          "durationMs": 1000,
+          "endOffsetMs": 2556,
+          "action": {
+            "triggerKeyword": "七分之二",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "七分之二",
+                "occurrence": 1
+              },
+              "order": 3,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 3500,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 3500,
+          "endOffsetMs": 3500,
+          "text": "比客车快七分之二，"
+        },
+        {
+          "type": "action",
+          "role": "punctuation_pause",
+          "index": 0,
+          "startOffsetMs": 1556,
+          "durationMs": 1000,
+          "endOffsetMs": 2556,
+          "action": {
+            "triggerKeyword": "七分之二",
+            "action": {
+              "tool": "rough-notation",
+              "action": "underline",
+              "target": {
+                "region": "question",
+                "exactText": "七分之二",
+                "occurrence": 1
+              },
+              "order": 3,
+              "options": {
+                "type": "underline",
+                "animate": true,
+                "color": "#dc2626",
+                "strokeWidth": 2,
+                "padding": 5,
+                "iterations": 2,
+                "multiline": false,
+                "rtl": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "题目",
+      "speech": "问：两车经过多少小时相遇？",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "题目",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 4125,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4125,
+          "endOffsetMs": 4125,
+          "text": "问：两车经过多少小时相遇？"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 4125,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4125,
+          "endOffsetMs": 4125,
+          "text": "问：两车经过多少小时相遇？"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "分析",
+      "speech": "题目问的是，两车经过多少小时相遇，对吧？",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "分析",
+        "content": "求：相遇时间",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 7375,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 7375,
+          "endOffsetMs": 7375,
+          "text": "题目问的是，两车经过多少小时相遇，对吧？"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 1440,
+          "endOffsetMs": 1440,
+          "content": "求：相遇时间"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 7375,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 7375,
+          "endOffsetMs": 7375,
+          "text": "题目问的是，两车经过多少小时相遇，对吧？"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 1440,
+          "endOffsetMs": 1440,
+          "content": "求：相遇时间"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "分析",
+      "speech": "已知两地总路程是1152千米。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "分析",
+        "content": "总路程=1152千米",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 5950,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5950,
+          "endOffsetMs": 5950,
+          "text": "已知两地总路程是1152千米。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2400,
+          "endOffsetMs": 2400,
+          "content": "总路程=1152千米"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 5950,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5950,
+          "endOffsetMs": 5950,
+          "text": "已知两地总路程是1152千米。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2400,
+          "endOffsetMs": 2400,
+          "content": "总路程=1152千米"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "分析",
+      "speech": "货车速度是每小时72千米。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "分析",
+        "content": "货车速度=72千米/小时",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 5200,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5200,
+          "endOffsetMs": 5200,
+          "text": "货车速度是每小时72千米。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2880,
+          "endOffsetMs": 2880,
+          "content": "货车速度=72千米/小时"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 5200,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5200,
+          "endOffsetMs": 5200,
+          "text": "货车速度是每小时72千米。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2880,
+          "endOffsetMs": 2880,
+          "content": "货车速度=72千米/小时"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "分析",
+      "speech": "货车比客车快七分之二，这里的单位1是客车速度。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "分析",
+        "content": "快七分之二：客车速度是单位1",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 9075,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9075,
+          "endOffsetMs": 9075,
+          "text": "货车比客车快七分之二，这里的单位1是客车速度。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3360,
+          "endOffsetMs": 3360,
+          "content": "快七分之二：客车速度是单位1"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 9075,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9075,
+          "endOffsetMs": 9075,
+          "text": "货车比客车快七分之二，这里的单位1是客车速度。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3360,
+          "endOffsetMs": 3360,
+          "content": "快七分之二：客车速度是单位1"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "分析",
+      "speech": "要算相遇时间，我们得先知道两车的速度和，对吧？",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "分析",
+        "content": "相遇时间=总路程÷速度和",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 8500,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 8500,
+          "endOffsetMs": 8500,
+          "text": "要算相遇时间，我们得先知道两车的速度和，对吧？"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2880,
+          "endOffsetMs": 2880,
+          "content": "相遇时间=总路程÷速度和"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 8500,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 8500,
+          "endOffsetMs": 8500,
+          "text": "要算相遇时间，我们得先知道两车的速度和，对吧？"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2880,
+          "endOffsetMs": 2880,
+          "content": "相遇时间=总路程÷速度和"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "先算客车速度，客车速度加上它的七分之二就是货车速度。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "客车速度 x \\frac{9}{7}=72",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 10200,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10200,
+          "endOffsetMs": 10200,
+          "text": "先算客车速度，客车速度加上它的七分之二就是货车速度。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3120,
+          "endOffsetMs": 3120,
+          "content": "客车速度 x \\frac{9}{7}=72"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 10200,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10200,
+          "endOffsetMs": 10200,
+          "text": "先算客车速度，客车速度加上它的七分之二就是货车速度。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3120,
+          "endOffsetMs": 3120,
+          "content": "客车速度 x \\frac{9}{7}=72"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "所以客车速度等于72除以括号里1加七分之二，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "客车速度=72.-.\\frac{9}{7}",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 8375,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 8375,
+          "endOffsetMs": 8375,
+          "text": "所以客车速度等于72除以括号里1加七分之二，"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2640,
+          "endOffsetMs": 2640,
+          "content": "客车速度=72.-.\\frac{9}{7}"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 8375,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 8375,
+          "endOffsetMs": 8375,
+          "text": "所以客车速度等于72除以括号里1加七分之二，"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2640,
+          "endOffsetMs": 2640,
+          "content": "客车速度=72.-.\\frac{9}{7}"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "也就是72乘以七分之九，算出来是56千米/小时。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "72 x \\frac{7}{9}=56（千米/小时）",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 9075,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9075,
+          "endOffsetMs": 9075,
+          "text": "也就是72乘以七分之九，算出来是56千米/小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4320,
+          "endOffsetMs": 4320,
+          "content": "72 x \\frac{7}{9}=56（千米/小时）"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 9075,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9075,
+          "endOffsetMs": 9075,
+          "text": "也就是72乘以七分之九，算出来是56千米/小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4320,
+          "endOffsetMs": 4320,
+          "content": "72 x \\frac{7}{9}=56（千米/小时）"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "再算速度和，客车56加货车72等于128千米/小时。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "速度和=56+72=128（千米/小时）",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 9825,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9825,
+          "endOffsetMs": 9825,
+          "text": "再算速度和，客车56加货车72等于128千米/小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4800,
+          "endOffsetMs": 4800,
+          "content": "速度和=56+72=128（千米/小时）"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 9825,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 9825,
+          "endOffsetMs": 9825,
+          "text": "再算速度和，客车56加货车72等于128千米/小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4800,
+          "endOffsetMs": 4800,
+          "content": "速度和=56+72=128（千米/小时）"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "最后，相遇时间等于总路程除以速度和，",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "相遇时间=1152.-.128",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 7000,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 7000,
+          "endOffsetMs": 7000,
+          "text": "最后，相遇时间等于总路程除以速度和，"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3120,
+          "endOffsetMs": 3120,
+          "content": "相遇时间=1152.-.128"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 7000,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 7000,
+          "endOffsetMs": 7000,
+          "text": "最后，相遇时间等于总路程除以速度和，"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3120,
+          "endOffsetMs": 3120,
+          "content": "相遇时间=1152.-.128"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "算出来是9小时。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "相遇时间=9（小时）",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 3325,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 3325,
+          "endOffsetMs": 3325,
+          "text": "算出来是9小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2400,
+          "endOffsetMs": 2400,
+          "content": "相遇时间=9（小时）"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 3325,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 3325,
+          "endOffsetMs": 3325,
+          "text": "算出来是9小时。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2400,
+          "endOffsetMs": 2400,
+          "content": "相遇时间=9（小时）"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "解答",
+      "speech": "所以答：两车经过9小时相遇。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "解答",
+        "content": "答：经过9小时相遇",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 5200,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5200,
+          "endOffsetMs": 5200,
+          "text": "所以答：两车经过9小时相遇。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2160,
+          "endOffsetMs": 2160,
+          "content": "答：经过9小时相遇"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 5200,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 5200,
+          "endOffsetMs": 5200,
+          "text": "所以答：两车经过9小时相遇。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 2160,
+          "endOffsetMs": 2160,
+          "content": "答：经过9小时相遇"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "总结",
+      "speech": "总结一下，这种带分数关系的相遇问题，第一步是求速度和。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "总结",
+        "content": "第一步：用分数除法求客车速度，再求速度和",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 10700,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10700,
+          "endOffsetMs": 10700,
+          "text": "总结一下，这种带分数关系的相遇问题，第一步是求速度和。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4800,
+          "endOffsetMs": 4800,
+          "content": "第一步：用分数除法求客车速度，再求速度和"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 10700,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10700,
+          "endOffsetMs": 10700,
+          "text": "总结一下，这种带分数关系的相遇问题，第一步是求速度和。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 4800,
+          "endOffsetMs": 4800,
+          "content": "第一步：用分数除法求客车速度，再求速度和"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "总结",
+      "speech": "关键是看清单位1，用已知量除以对应分率，再套相遇公式。",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "总结",
+        "content": "第二步：相遇时间=总路程÷速度和",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 10700,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10700,
+          "endOffsetMs": 10700,
+          "text": "关键是看清单位1，用已知量除以对应分率，再套相遇公式。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3840,
+          "endOffsetMs": 3840,
+          "content": "第二步：相遇时间=总路程÷速度和"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 10700,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 10700,
+          "endOffsetMs": 10700,
+          "text": "关键是看清单位1，用已知量除以对应分率，再套相遇公式。"
+        },
+        {
+          "type": "board",
+          "role": "writing",
+          "startOffsetMs": 0,
+          "durationMs": 3840,
+          "endOffsetMs": 3840,
+          "content": "第二步：相遇时间=总路程÷速度和"
+        }
+      ]
+    },
+    {
+      "duration": 0,
+      "durationLabel": "预估",
+      "stage": "总结",
+      "speech": "路虽远，行则将至，加油！",
+      "audioUrl": "音频暂未生成",
+      "mp3": "",
+      "audioDurationMs": null,
+      "board": {
+        "stage": "总结",
+        "content": "",
+        "startDelay": 0
+      },
+      "actionSpec": [],
+      "estimatedDurationMs": 4375,
+      "exclusiveExecutionPlan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4375,
+          "endOffsetMs": 4375,
+          "text": "路虽远，行则将至，加油！"
+        }
+      ],
+      "timingPolicy": "speech-full-board-action-mutually-exclusive",
+      "totalDurationMs": 4375,
+      "plan": [
+        {
+          "type": "speech",
+          "role": "narration_full",
+          "startOffsetMs": 0,
+          "durationMs": 4375,
+          "endOffsetMs": 4375,
+          "text": "路虽远，行则将至，加油！"
+        }
+      ]
+    }
+  ],
+  "filename": "deliverable-20261206-160749-633.json",
+  "htmlFilename": "deliverable-20261206-160749-633.html",
+  "createdAt": "2026-12-06T08:07:52.309Z"
+}
